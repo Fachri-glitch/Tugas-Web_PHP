@@ -1,0 +1,11 @@
+CREATE DATABASE sekolah;
+
+USE sekolah;
+
+CREATE TABLE siswa (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nis VARCHAR(20) NOT NULL UNIQUE,
+    nama VARCHAR(100) NOT NULL,
+    kelas VARCHAR(20) NOT NULL,
+    nilai DECIMAL(5,2) NOT NULL
+);

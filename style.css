@@ -1,0 +1,68 @@
+
+/* Mengatur tampilan seluruh halaman */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    margin: 0;
+    padding: 30px;
+    color: #1e293b;
+}
+
+/* Judul halaman */
+h2 {
+    color: #1e3a8a;
+    margin-bottom: 20px;
+}
+
+/* Tampilan form */
+form {
+    margin-bottom: 15px;
+}
+
+/* Tampilan input */
+input {
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    margin: 5px;
+}
+
+/* Tampilan tombol */
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Tampilan tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 20px;
+}
+
+/* Sel tabel */
+th, td {
+    border: 1px solid #e2e8f0;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Judul kolom */
+th {
+    background-color: #1e40af;
+    color: white;
+}
+
+/* Warna baris tabel */
+tr:nth-child(even) {
+    background-color: #f8fafc;
+}
